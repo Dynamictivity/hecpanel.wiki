@@ -20,7 +20,7 @@ The following installation instructions are not production-ready, please ensure 
 
 ### Appendix A
 
-`		location ~ /hecpanel/css/(?<filename>.+)$ {
+		location ~ /hecpanel/css/(?<filename>.+)$ {
 			rewrite ^ /hecpanel/app/webroot/css/$filename last;
 		}
 				
@@ -39,4 +39,4 @@ The following installation instructions are not production-ready, please ensure 
 		location /hecpanel {
 			index index.php;
 			rewrite ^/hecpanel/(.*)+$ /hecpanel/app/webroot/index.php?$1;
-		}`
+		}
