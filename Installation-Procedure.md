@@ -55,6 +55,7 @@ The following installation instructions are not production-ready, please ensure 
 2. Put anything you like for the "Name" and click on "Submit"
 3. You will receive an error "Unknown email configuration "mandrill". This is a known issue.
 4. Go back to the "Instance List" and click on the "Start" button.
+5. Join and play on the server to verify it is working, IP and port information are displayed in the "Instance List".
 
 ### Appendix A
 		location ~* \.(eot|otf|ttf|woff)$ {
