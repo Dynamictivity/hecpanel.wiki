@@ -4,7 +4,7 @@ The following installation instructions are not production-ready, please ensure 
    - Use default settings (C:\server)
    - Create your database: hecpanel
    - Import the hse.ql into your new database: _C:\server\www\hecpanel\app\Config\Schema\hse.sql_
-   - Add the code in **Appendix A** to the primary server declaration in NGINX config _C:\server\bin\nginx\conf_ above the block that opens with "location ~ \.php$ {".
+   - Add the code in **Appendix A** to the primary server declaration in NGINX config _C:\server\bin\nginx\conf_ above the block that opens with `location ~ \.php$ {`.
 2. Install Steam [http://store.steampowered.com/](http://store.steampowered.com/)
 3. Install Space Engineers [http://store.steampowered.com/app/244850/](http://store.steampowered.com/app/244850/)
 4. Install HEcPanel
