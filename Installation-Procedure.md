@@ -13,13 +13,12 @@ The following installation instructions are not production-ready, please ensure 
    - Copy _C:\server\www\hecpanel\app\tmp-skel_ to _C:\server\www\hecpanel\app\tmp_
    - Copy _C:\server\www\hecpanel\app\Config\database.php.default_ to _C:\server\www\hecpanel\app\Config\database.php_
      - Use this guide to setup the database configuration: http://book.cakephp.org/2.0/en/development/configuration.html
-   - Copy _C:\server\www\hecpanel\app\Config\email.php.default_ to _C:\server\www\hecpanel\app\Config\email.php_
+   - Copy _C:\server\www\hecpanel\app\Config\email.php.default_ to _C:\server\www\hecpanel\app\Config\email.php_ See **Appendix B** for a basic example.
      - Use this guide to setup the email configuration: http://book.cakephp.org/2.0/en/core-utility-libraries/email.html#configuration
    - Copy _C:\server\www\hecpanel\app\Config\hecpanelconfig.php.default_ to _C:\server\www\hecpanel\app\Config\hecpanelconfig.php_
      - Adjust the values in hecpanelconfig.php to your liking.
 
 ### Appendix A
-
 		location ~ /hecpanel/css/(?<filename>.+)$ {
 			rewrite ^ /hecpanel/app/webroot/css/$filename last;
 		}
@@ -40,3 +39,15 @@ The following installation instructions are not production-ready, please ensure 
 			index index.php;
 			rewrite ^/hecpanel/(.*)+$ /hecpanel/app/webroot/index.php?$1;
 		}
+
+### Appendix B
+	public $default = array(
+		'datasource' => 'Database/Mysql',
+		'persistent' => false,
+		'host' => 'localhost',
+		'login' => 'root',
+		'password' => '',
+		'database' => 'hecpanel',
+		'prefix' => '',
+		//'encoding' => 'utf8',
+	);
