@@ -33,7 +33,15 @@ The following installation instructions are not production-ready, please ensure 
 2. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix C**
 
 ## Configure Host Server
-1. Log-in to `http://localhost/hecpanel/admin/instances/host_servers` using the following username/password: `hecpaneladmin\hecpaneladmin`
+1. Log-in to `http://localhost/hecpanel/admin/instances/host_servers` using the following username/password: `hecadmin/hecadmin`
+2. Proceed to "Instances -> Host Servers" and click on "Add New"
+3. From a command prompt on the host system, type the following to retrieve your "Servername": `hostname`
+4. Input that hostname into the "Servername" field in the form.
+5. Input `localhost` into the form for "Hostname".
+6. From a command prompt on the host system, type the following to retrieve your "IP Address": `ipconfig`
+7. Input the "IPv4 Address" address in to the "IP Address" field of the form.
+8. Input `0` into the form field for "Instance Limit Override".
+9. Click on "Submit"
 
 ## Test Installation
 
