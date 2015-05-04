@@ -19,6 +19,10 @@ The following installation instructions are not production-ready, please ensure 
      - Adjust the values in hecpanelconfig.php to your liking.
 
 ### Appendix A
+		location ~* \.(eot|otf|ttf|woff)$ {
+			add_header Access-Control-Allow-Origin *;
+		}
+		
 		location ~ /hecpanel/css/(?<filename>.+)$ {
 			rewrite ^ /hecpanel/app/webroot/css/$filename last;
 		}
@@ -34,10 +38,10 @@ The following installation instructions are not production-ready, please ensure 
 		location ~ /hecpanel/js/(?<filename>.+)$ {
 			rewrite ^ /hecpanel/app/webroot/js/$filename last;
 		}
-				
+
 		location /hecpanel {
 			index index.php;
-			rewrite ^/hecpanel/(.*)+$ /hecpanel/app/webroot/index.php?$1;
+			try_files $uri $uri/ /hecpanel/app/webroot/index.php?$args;
 		}
 
 ### Appendix B
