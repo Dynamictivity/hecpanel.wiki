@@ -1,5 +1,7 @@
+# Warning
 The following installation instructions are not production-ready, please ensure proper security configurations before setting this up in a production environment. Dynamictivity is not responsible for any loss due to negligence, security is your responsibility and is not covered in the scope of this documentation.
 
+## Install/Configure Web Server, Database and Control Panel Front-End
 1. Install WPN-XM [http://wpn-xm.org/](http://wpn-xm.org/)
    - Use default settings (C:\server)
    - Create your database: hecpanel
@@ -55,3 +57,7 @@ The following installation instructions are not production-ready, please ensure 
 		'prefix' => '',
 		//'encoding' => 'utf8',
 	);
+
+## Setup Cron
+
+## Test Installation
