@@ -4,9 +4,23 @@ The following installation instructions are not production-ready, please ensure 
    - Use default settings (C:\server)
    - Create your database: hecpanel
    - Import the hse.ql into your new database: _C:\server\www\hecpanel\app\Config\Schema\hse.sql_
-   - Add the following to the primary server declaration in NGINX config _C:\server\bin\nginx\conf_ above the block that opens with "location ~ \.php$ {":
+   - Add the code in **Appendix A** to the primary server declaration in NGINX config _C:\server\bin\nginx\conf_ above the block that opens with "location ~ \.php$ {".
+2. Install Steam [http://store.steampowered.com/](http://store.steampowered.com/)
+3. Install Space Engineers [http://store.steampowered.com/app/244850/](http://store.steampowered.com/app/244850/)
+4. Install HEcPanel
+   - Download HEcPanel [https://github.com/Dynamictivity/hecpanel](https://github.com/Dynamictivity/hecpanel)
+   - Extract to _C:\server\www\hecpanel_
+   - Copy _C:\server\www\hecpanel\app\tmp-skel_ to _C:\server\www\hecpanel\app\tmp_
+   - Copy _C:\server\www\hecpanel\app\Config\database.php.default_ to _C:\server\www\hecpanel\app\Config\database.php_
+     - Use this guide to setup the database configuration: http://book.cakephp.org/2.0/en/development/configuration.html
+   - Copy _C:\server\www\hecpanel\app\Config\email.php.default_ to _C:\server\www\hecpanel\app\Config\email.php_
+     - Use this guide to setup the email configuration: http://book.cakephp.org/2.0/en/core-utility-libraries/email.html#configuration
+   - Copy _C:\server\www\hecpanel\app\Config\hecpanelconfig.php.default_ to _C:\server\www\hecpanel\app\Config\hecpanelconfig.php_
+     - Adjust the values in hecpanelconfig.php to your liking.
 
-		location ~ /hecpanel/css/(?<filename>.+)$ {
+### Appendix A
+
+`		location ~ /hecpanel/css/(?<filename>.+)$ {
 			rewrite ^ /hecpanel/app/webroot/css/$filename last;
 		}
 				
@@ -25,21 +39,4 @@ The following installation instructions are not production-ready, please ensure 
 		location /hecpanel {
 			index index.php;
 			rewrite ^/hecpanel/(.*)+$ /hecpanel/app/webroot/index.php?$1;
-		}
-		
-location /hecpanel {
-    index index.php;
-    rewrite ^/hecpanel/(.*)+$ /hecpanel/app/webroot/index.php?$1;
-}
-2. Install Steam [http://store.steampowered.com/](http://store.steampowered.com/)
-3. Install Space Engineers [http://store.steampowered.com/app/244850/](http://store.steampowered.com/app/244850/)
-4. Install HEcPanel
-   - Download HEcPanel [https://github.com/Dynamictivity/hecpanel](https://github.com/Dynamictivity/hecpanel)
-   - Extract to _C:\server\www\hecpanel_
-   - Copy _C:\server\www\hecpanel\app\tmp-skel_ to _C:\server\www\hecpanel\app\tmp_
-   - Copy _C:\server\www\hecpanel\app\Config\database.php.default_ to _C:\server\www\hecpanel\app\Config\database.php_
-     - Use this guide to setup the database configuration: http://book.cakephp.org/2.0/en/development/configuration.html
-   - Copy _C:\server\www\hecpanel\app\Config\email.php.default_ to _C:\server\www\hecpanel\app\Config\email.php_
-     - Use this guide to setup the email configuration: http://book.cakephp.org/2.0/en/core-utility-libraries/email.html#configuration
-   - Copy _C:\server\www\hecpanel\app\Config\hecpanelconfig.php.default_ to _C:\server\www\hecpanel\app\Config\hecpanelconfig.php_
-     - Adjust the values in hecpanelconfig.php to your liking.
+		}`
