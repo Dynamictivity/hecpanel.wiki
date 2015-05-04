@@ -28,10 +28,6 @@ The following installation instructions are not production-ready, please ensure 
 5. Create a new folder `C:\INSTANCES\LIBS\DEV`
 6. Copy the contents of `C:\server\www\hecpanel\app\Config\SKEL` to `C:\INSTANCES\LIBS\DEV`
 
-## Setup Cron-Job
-1. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
-2. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix C**
-
 ## Configure Host Server
 1. Log-in to `http://localhost/hecpanel/admin/instances/host_servers` using the following username/password: `hecadmin/hecadmin`
 2. Proceed to "Instances -> Host Servers" and click on "Add New"
@@ -42,6 +38,10 @@ The following installation instructions are not production-ready, please ensure 
 7. Input the "IPv4 Address" address in to the "IP Address" field of the form.
 8. Input `0` into the form field for "Instance Limit Override".
 9. Click on "Submit"
+
+## Setup Cron-Job
+1. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
+2. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix C**
 
 ## Test Installation
 
@@ -89,9 +89,6 @@ The following installation instructions are not production-ready, please ensure 
 		App : app
 		Path: C:\server\www\hecpanel\app\
 		---------------------------------------------------------------
-		Notice Error: Undefined index: HostServer in [C:\server\www\hecpanel\app\Plugin\
-		Instances\Console\Command\SeServerShell.php, line 123]
-
 		\app\Plugin\Instances\Console\Command\SeServerShell.php (line 388)
 		########## DEBUG ##########
 		array(
@@ -113,9 +110,6 @@ The following installation instructions are not production-ready, please ensure 
 				(int) 1 => array()
 		)
 		###########################
-		Notice Error: Undefined index: HostServer in [C:\server\www\hecpanel\app\Plugin\
-		Instances\Console\Command\SeServerShell.php, line 166]
-
 		\app\Plugin\Instances\Console\Command\SeServerShell.php (line 388)
 		########## DEBUG ##########
 		array(
@@ -129,6 +123,3 @@ The following installation instructions are not production-ready, please ensure 
 				(int) 0 => 'Cron completed.'
 		)
 		###########################
-
-
-		C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS>
