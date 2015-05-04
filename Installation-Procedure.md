@@ -6,21 +6,26 @@ The following installation instructions are not production-ready, please ensure 
    - Import the hse.ql into your new database: _C:\server\www\hecpanel\app\Config\Schema\hse.sql_
    - Add the following to the primary server declaration in NGINX config _C:\server\bin\nginx\conf_ above the block that opens with "location ~ \.php$ {":
 
-location ~ /hecpanel/css/(?<filename>.+)$ {
-	rewrite ^ /hecpanel/app/webroot/css/$filename last;
-}
-		
-location ~ /hecpanel/img/(?<filename>.+)$ {
-	rewrite ^ /hecpanel/app/webroot/img/$filename last;
-}
-		
-location ~ /hecpanel/fonts/(?<filename>.+)$ {
-	rewrite ^ /hecpanel/app/webroot/fonts/$filename last;
-}
-		
-location ~ /hecpanel/js/(?<filename>.+)$ {
-	rewrite ^ /hecpanel/app/webroot/js/$filename last;
-}
+		location ~ /hecpanel/css/(?<filename>.+)$ {
+			rewrite ^ /hecpanel/app/webroot/css/$filename last;
+		}
+				
+		location ~ /hecpanel/img/(?<filename>.+)$ {
+			rewrite ^ /hecpanel/app/webroot/img/$filename last;
+		}
+				
+		location ~ /hecpanel/fonts/(?<filename>.+)$ {
+			rewrite ^ /hecpanel/app/webroot/fonts/$filename last;
+		}
+				
+		location ~ /hecpanel/js/(?<filename>.+)$ {
+			rewrite ^ /hecpanel/app/webroot/js/$filename last;
+		}
+				
+		location /hecpanel {
+			index index.php;
+			rewrite ^/hecpanel/(.*)+$ /hecpanel/app/webroot/index.php?$1;
+		}
 		
 location /hecpanel {
     index index.php;
