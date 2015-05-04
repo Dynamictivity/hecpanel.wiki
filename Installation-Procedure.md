@@ -67,5 +67,5 @@ The following installation instructions are not production-ready, please ensure 
 6. Copy the contents of `C:\server\www\hecpanel\app\Config\SKEL` to `C:\INSTANCES\LIBS\DEV`
 
 ## Setup Cron-Job
-
+1. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
 ## Test Installation
