@@ -32,6 +32,9 @@ The following installation instructions are not production-ready, please ensure 
 1. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
 2. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix C**
 
+## Configure Host Server
+1. Log-in to `http://localhost/hecpanel/admin/instances/host_servers` using the following username/password: `hecpaneladmin\hecpaneladmin`
+
 ## Test Installation
 
 ### Appendix A
