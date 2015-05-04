@@ -20,6 +20,20 @@ The following installation instructions are not production-ready, please ensure 
    - Copy `C:\server\www\hecpanel\app\Config\hecpanelconfig.php.default` to `C:\server\www\hecpanel\app\Config\hecpanelconfig.php`
      - Adjust the values in hecpanelconfig.php to your liking.
 
+## Setup Application Skeleton and Folders
+1. Create a new folder `C:\INSTANCES`
+2. Create a new folder `C:\INSTANCES\DEV_INSTANCES`
+3. Create a new folder `C:\INSTANCES\DEV_INSTANCES_BACKUP`
+4. Create a new folder `C:\INSTANCES\LIBS`
+5. Create a new folder `C:\INSTANCES\LIBS\DEV`
+6. Copy the contents of `C:\server\www\hecpanel\app\Config\SKEL` to `C:\INSTANCES\LIBS\DEV`
+
+## Setup Cron-Job
+1. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
+2. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix C**
+
+## Test Installation
+
 ### Appendix A
 		location ~* \.(eot|otf|ttf|woff)$ {
 			add_header Access-Control-Allow-Origin *;
@@ -58,14 +72,52 @@ The following installation instructions are not production-ready, please ensure 
 		//'encoding' => 'utf8',
 	);
 
-## Setup Application Skeleton and Folders
-1. Create a new folder `C:\INSTANCES`
-2. Create a new folder `C:\INSTANCES\DEV_INSTANCES`
-3. Create a new folder `C:\INSTANCES\DEV_INSTANCES_BACKUP`
-4. Create a new folder `C:\INSTANCES\LIBS`
-5. Create a new folder `C:\INSTANCES\LIBS\DEV`
-6. Copy the contents of `C:\server\www\hecpanel\app\Config\SKEL` to `C:\INSTANCES\LIBS\DEV`
+### Appendix C
+		Welcome to CakePHP v2.6.4 Console
+		---------------------------------------------------------------
+		App : app
+		Path: C:\server\www\hecpanel\app\
+		---------------------------------------------------------------
+		Notice Error: Undefined index: HostServer in [C:\server\www\hecpanel\app\Plugin\
+		Instances\Console\Command\SeServerShell.php, line 123]
 
-## Setup Cron-Job
-1. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
-## Test Installation
+		\app\Plugin\Instances\Console\Command\SeServerShell.php (line 388)
+		########## DEBUG ##########
+		array(
+				(int) 0 => 'Get queued commands:',
+				(int) 1 => array()
+		)
+		###########################
+		\app\Plugin\Instances\Console\Command\SeServerShell.php (line 388)
+		########## DEBUG ##########
+		array(
+				(int) 0 => 'Execute commands:',
+				(int) 1 => array()
+		)
+		###########################
+		\app\Plugin\Instances\Console\Command\SeServerShell.php (line 388)
+		########## DEBUG ##########
+		array(
+				(int) 0 => 'Mark commands as executed:',
+				(int) 1 => array()
+		)
+		###########################
+		Notice Error: Undefined index: HostServer in [C:\server\www\hecpanel\app\Plugin\
+		Instances\Console\Command\SeServerShell.php, line 166]
+
+		\app\Plugin\Instances\Console\Command\SeServerShell.php (line 388)
+		########## DEBUG ##########
+		array(
+				(int) 0 => 'Disable non-recurring commands:',
+				(int) 1 => array()
+		)
+		###########################
+		\app\Plugin\Instances\Console\Command\SeServerShell.php (line 388)
+		########## DEBUG ##########
+		array(
+				(int) 0 => 'Cron completed.'
+		)
+		###########################
+
+
+		C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS>
