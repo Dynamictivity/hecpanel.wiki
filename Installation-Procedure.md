@@ -58,6 +58,14 @@ The following installation instructions are not production-ready, please ensure 
 		//'encoding' => 'utf8',
 	);
 
-## Setup Cron
+## Setup Application Skeleton and Folders
+1. Create a new folder _C:\INSTANCES_
+2. Create a new folder _C:\INSTANCES\DEV_INSTANCES_
+3. Create a new folder _C:\INSTANCES\DEV_INSTANCES_BACKUP_
+4. Create a new folder _C:\INSTANCES\LIBS_
+5. Create a new folder _C:\INSTANCES\LIBS\DEV_
+6. Copy the contents of _C:\server\www\hecpanel\app\Config\SKEL_ to _C:\INSTANCES\LIBS\DEV_
+
+## Setup Cron-Job
 
 ## Test Installation
