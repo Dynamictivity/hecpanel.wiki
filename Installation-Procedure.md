@@ -5,7 +5,7 @@ The following installation instructions are not production-ready, please ensure 
 1. Install WPN-XM [http://wpn-xm.org/](http://wpn-xm.org/)
    - Use default settings (C:\server)
    - Create your database: hecpanel
-   - Import the hse.ql into your new database: `C:\server\www\hecpanel\app\Config\Schema\hse.sql`
+   - Import the hse.ql and maria.sql into your new database: `C:\server\www\hecpanel\app\Config\Schema\hse.sql` and `C:\server\www\hecpanel\app\Config\Schema\maria.sql`
    - Add the code in **Appendix A** to the primary server declaration in NGINX config `C:\server\bin\nginx\conf` above the block that opens with `location ~ \.php$ {`
 2. Install Steam [http://store.steampowered.com/](http://store.steampowered.com/)
 3. Install Space Engineers [http://store.steampowered.com/app/244850/](http://store.steampowered.com/app/244850/)
@@ -30,7 +30,7 @@ The following installation instructions are not production-ready, please ensure 
 
 ## Configure Host Server
 1. Log-in to `http://localhost/hecpanel/admin/instances/host_servers` using the following username/password: `hecadmin/hecadmin`
-2. Proceed to "Instances -> Host Servers" and click on "Add New"
+2. Proceed to "Instances -> Host Servers" and click on "Add New".
 3. From a command prompt on the host system, type the following to retrieve your "Servername": `hostname`
 4. Input that hostname into the "Servername" field in the form.
 5. Input `localhost` into the form for "Hostname".
@@ -38,12 +38,23 @@ The following installation instructions are not production-ready, please ensure 
 7. Input the "IPv4 Address" address in to the "IP Address" field of the form.
 8. Input `0` into the form field for "Instance Limit Override".
 9. Click on "Submit"
+10. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
+11. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix C**
+12. Proceed to "Instances -> Command Queue" and click on "Add New".
+13. Select the "Command": `[checkForUpdates] Check for Space Engineers updates`
+14. Select the "Host Server": `localhost`
+15. Ensure that "Enabled" is `checked`.
+16. Click on "Submit".
+17. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` You should see a bunch of files being copied, if not, please double-check all paths, folder creations and Steam/Space Engineers installation.
 
 ## Setup Cron-Job
-1. Open up `C:\server\www\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'server' . DS . 'www' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
-2. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix C**
+1. Use "Windows Task Scheduler" or another cron-tool of your choice to automatically call `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS\cron.bat` every minute.
 
 ## Test Installation
+1. Proceed to "Instances -> List Instances" and click on "Add New".
+2. Put anything you like for the "Name" and click on "Submit"
+3. You will receive an error "Unknown email configuration "mandrill". This is a known issue.
+4. Go back to the "Instance List" and click on the "Start" button.
 
 ### Appendix A
 		location ~* \.(eot|otf|ttf|woff)$ {
