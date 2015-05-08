@@ -1,1 +1,1 @@
-## [Installation Procedure](https://github.com/Dynamictivity/hecpanel/wiki/Installation-Procedure)
+## [Download & Installation Procedure](https://github.com/Dynamictivity/hecpanel/wiki/Installation-Procedure)
