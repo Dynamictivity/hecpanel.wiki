@@ -66,10 +66,12 @@ The image above can be used for your Creative profile configuration, while the i
 
 ####Inventory Size Multiplier 
 
+The default Inventory Size is set to 400 Liters. To calculate how large your Inventory Size will be based off your number selection, multiply your chosen number by 400. 
 
+****ie****
 
-|  x1  | x3  |
-|----|----|
-|  400L | 1200L |
+|  x1  | x2  | x3 |
+|----|----|----|
+|  400L | 800L | 1200L |
 
 ![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no)    ![](https://lh3.googleusercontent.com/6CyehbDG-52xQoYDNYZ5jWcrGxPwVCTkCnvsJIamHw=w204-h300-no)
