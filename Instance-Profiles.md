@@ -1,7 +1,7 @@
 # Configure your Instance Profile
 
 ### Contents: 
-- [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]] - [[Game Mode|]]
+[[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]     [[Game Mode|]]
 - [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
 
 - [[Inventory Size Multiplier|]]
