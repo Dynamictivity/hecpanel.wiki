@@ -1,4 +1,4 @@
-# How to Configure your Instance Profile
+# Configure your Instance Profile
 
 ### Preparing to Edit
 
