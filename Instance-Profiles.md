@@ -19,3 +19,6 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 ![](https://lh3.googleusercontent.com/K1cdPkQKCP2in6S6oTNk2YvWXH5uFriYgl34rTeMHg=w87-h68-no)
 
 #### Name your Server
+
+![](https://lh3.googleusercontent.com/cU87LF2_TxpoXaMOBqcXbjsLjRKw3cgqEgJ-yOflHw=w500-h281-no)
+![](https://lh3.googleusercontent.com/l_2PYFOdhhINRXjGMYnBxWWqO3lDABiKVGudv0CuPg=w500-h281-no)
