@@ -70,4 +70,4 @@ The image above can be used for your Creative profile configuration, while the i
 |---|---|
 |  400L | 1200L |
 
-![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no) ![](https://lh3.googleusercontent.com/19sRha264mWv83L27YA2JnARUcM0FnC-VvGcN7_Fkg=w204-h301-no)
+![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no)   ![](https://lh3.googleusercontent.com/6CyehbDG-52xQoYDNYZ5jWcrGxPwVCTkCnvsJIamHw=w204-h300-no)
