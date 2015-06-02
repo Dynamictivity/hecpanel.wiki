@@ -14,7 +14,7 @@ To create a new Instance Profile, click Add New.
 
 ![](https://lh3.googleusercontent.com/aos-nejv5xPHoxafrQTQDBP4MrUvXAc6HSJizkL7Qg=w87-h37-no)
 
-Or to configure a pre-existing Instance Profile, click the gear symbol under the Actions heading.
+Or to configure a pre-existing Instance Profile, click the gear symbol under the Actions heading of your desired profile.
 
 ![](https://lh3.googleusercontent.com/K1cdPkQKCP2in6S6oTNk2YvWXH5uFriYgl34rTeMHg=w87-h68-no)
 
