@@ -1,2 +1,2 @@
 This page will outline how to edit your instance.
-[Pic 1](https://www.dropbox.com/s/21xfx1l2f71su6i/Instance%20Profile%20Title%20Page.PNG?dl=0)
+![Instance](https://www.dropbox.com/s/21xfx1l2f71su6i/Instance%20Profile%20Title%20Page.PNG?dl=0)
