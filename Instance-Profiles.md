@@ -1,7 +1,7 @@
 # Configure your Instance Profile
 
 ### Contents: 
-- [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]     
+- [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]                                    [[Enable Spectator|]]
 - [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
 - [[Game Mode|]]
 - [[Inventory Size Multiplier|]]
@@ -17,7 +17,7 @@
 - [[Show Player Names on Hud|]]
 - [[Thruster Damage|]]
 - [[Cargo Ships Enabled|]]
-- [[Enable Spectator|]]
+
 - [[Remove Trash|]]
 - [[World Size Km|]]
 - [[Respawn Ship Delete|]]
