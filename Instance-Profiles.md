@@ -76,4 +76,4 @@ The default Inventory Size is set to 400 Liters. To calculate how large your Inv
 
 Your <b>volume</b> indicates your Inventory Size.
 
-![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no)    ![](https://lh3.googleusercontent.com/6CyehbDG-52xQoYDNYZ5jWcrGxPwVCTkCnvsJIamHw=w204-h300-no)
+![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no)
