@@ -1,10 +1,10 @@
 # Configure your Instance Profile
 
-### Contents: ---
+### Contents: 
 - [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]
 - [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
 
--
+---
 #### Preparing to Edit
 
 Login into the [Control Panel](http://panel.hostedspaceengineers.com/) with your Hosted Engineers credentials. Click Instance Profiles.
