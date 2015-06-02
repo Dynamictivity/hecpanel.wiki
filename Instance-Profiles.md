@@ -1,7 +1,7 @@
 # Configure your Instance Profile
 
 Contents:
-- 
+- [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]
 
 ### Preparing to Edit
 
