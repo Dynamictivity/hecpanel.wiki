@@ -35,6 +35,7 @@
 - [[View Distance|]]
 - [[Scenario Subtype|]]
 - [[Asteroid Amount|]]
+
 ---
 #### Preparing to Edit
 
