@@ -53,7 +53,7 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 #### Name your Server
 
 
-|[[Preparing to edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]];   	|   	|
+|;[[Preparing to edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]];   	|   	|
 |---	|---	|
 |Name your Server   	|   	|
 |   	|   	|
