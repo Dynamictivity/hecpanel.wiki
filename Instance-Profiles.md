@@ -64,6 +64,8 @@ The image above can be used for your Creative profile configuration, while the i
 
 #### Game Mode
 
+There are two Game Modes in Space Engineers, Survival Mode and Creative Mode.
+
 <b>Survival Mode:</b>
 
 Players need to harvest ore, use the refinery to refine ore to ingots, produce construction components in the assembler and then manually build blocks on site using a welder tool. The management of resources aims for realism (inventory capacity, processing speeds). Players need to watch uranium in reactors and energy in their space suit. If the player dies, he is respawned in his medical room. If he does not have a medical room, then he is respawned in a rescue ship at a distant location in the sector.
