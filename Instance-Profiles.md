@@ -52,4 +52,6 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 
 #### Name your Server
 
->sdfsdfsdfdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+#### Game Mode
+
+####Inventory Size Multiplier 
