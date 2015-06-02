@@ -1,2 +1,2 @@
 This page will outline how to use Instance Profiles
-![](https://goo.gl/photos/28ZbKDu538AvcKDX7)
+![](http://s6.postimg.org/gqo4z5pz1/Instance_Profile_Title_Page.png)
