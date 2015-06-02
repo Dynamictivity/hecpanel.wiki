@@ -6,5 +6,5 @@ Login into the [Control Panel](http://panel.hostedspaceengineers.com/) with your
 
 To create a new Instance Profile, click Add New. 
 
-![](https://lh3.googleusercontent.com/1_aynDNP9dIdvdsJsvVpPsqJl4Gq0U6h0Jqyoxa7Aw=w125-h83-no)
+![](https://lh3.googleusercontent.com/aos-nejv5xPHoxafrQTQDBP4MrUvXAc6HSJizkL7Qg=w87-h37-no)
 
