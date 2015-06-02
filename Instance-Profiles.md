@@ -53,10 +53,10 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 #### Name your Server
 
 
-|  # Contents 	|   	|
-|---	|---	|
 |Preparing to edit   	|   	|
+|---	|---	|
 |Name your Server   	|   	|
+|   	|   	|
 |   	|   	|
 |   	|   	|
 |   	|   	|
