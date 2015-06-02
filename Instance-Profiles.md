@@ -3,7 +3,6 @@
 ### Contents: 
 - [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]
 - [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
-
 ---
 #### Preparing to Edit
 
