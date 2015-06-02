@@ -54,7 +54,7 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 
 It is recommended that you give your Instance Profile a unique name to indicate its purpose. This is so it can be <i>easily</i> used as a reference. 
 
-i.e
+****i.e
 
 ![](https://lh3.googleusercontent.com/WLfFvMLlzR98v41jiAR-hYWUsJqp9wTB1Wztf8IVVA=w359-h60-no)
 
