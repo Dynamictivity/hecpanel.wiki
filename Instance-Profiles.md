@@ -1,7 +1,7 @@
 # Configure your Instance Profile
 
 ### Contents: 
-- [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]      ----> [[Enable Spectator|]]                    
+- [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]                      [[Enable Spectator|]]                    
 - [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
 - [[Game Mode|]]
 - [[Inventory Size Multiplier|]]
@@ -51,3 +51,21 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 ![](https://lh3.googleusercontent.com/K1cdPkQKCP2in6S6oTNk2YvWXH5uFriYgl34rTeMHg=w87-h68-no)
 
 #### Name your Server
+
+
+|   	|   	|
+|---	|---	|
+|Preparing to edit   	|   	|
+|Name your Server   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
+|   	|   	|
