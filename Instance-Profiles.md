@@ -65,3 +65,9 @@ The image above can be used for your Creative profile configuration, while the i
 #### Game Mode
 
 ####Inventory Size Multiplier 
+
+|  x1  | x3  |
+|---|---|
+|  400L | 1200L |
+
+![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no)
