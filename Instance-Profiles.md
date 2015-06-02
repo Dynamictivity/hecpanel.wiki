@@ -52,7 +52,7 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 
 #### Name your Server
 
-It is recommended that you give your Instance Profile a unique name to indicate its purpose. This is so it can later be __easily used as a reference. 
+It is recommended that you give your Instance Profile a unique name to indicate its purpose. This is so it can later be <i>easily</i> used as a reference. 
 
 ![](https://lh3.googleusercontent.com/WLfFvMLlzR98v41jiAR-hYWUsJqp9wTB1Wztf8IVVA=w359-h60-no)
 ![](https://lh3.googleusercontent.com/fVtVXzQ9JPyGpjGImRLsWZaPRM1h61qrlnO0yVU1mQ=w359-h60-no)
