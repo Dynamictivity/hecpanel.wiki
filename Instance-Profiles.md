@@ -10,6 +10,7 @@
 - [[Online Mode|]]
 - [[Max Floating Objects|]]
 - [[Environment Hostility|]]
+
 ---
 #### Preparing to Edit
 
