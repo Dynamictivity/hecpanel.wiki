@@ -18,11 +18,27 @@
 - [[Thruster Damage|]]
 - [[Cargo Ships Enabled|]]
 - [[Enable Spectator|]]
-
+- [[Remove Trash|]]
+- [[World Size Km|]]
+- [[Respawn Ship Delete|]]
+- [[Reset Ownership|]]
+- [[Welder/Grinder Speed Multipliers|]]
+- [[Realistic Sound|]]
+- [[Client Can Save|]]
+- [[Hack Speed Multiplier|]]
+- [[Permanent Death|]]
+- [[Spawn Ship Time Multiplier|]]
+- [[Procedural Density/Seed|]]
+- [[Destructible Blocks|]]
+- [[Enable Ingame Scripts|]]
+- [[Enable Oxygen|]]
+- [[View Distance|]]
+- [[Scenario Subtype|]]
+- [[Asteroid Amount|]]
 ---
 #### Preparing to Edit
 
-   Login into the [Control Panel](http://panel.hostedspaceengineers.com/) with your Hosted Engineers credentials. Click Instance Profiles.
+Login into the [Control Panel](http://panel.hostedspaceengineers.com/) with your Hosted Engineers credentials. Click Instance Profiles.
 
 ![](https://lh3.googleusercontent.com/bMcWL6pZJ1p6x2PXK5C71Gi8ESQVYiReoAuT0a7YTg=w946-h89-no)
 To create a new Instance Profile, click Add New. 
