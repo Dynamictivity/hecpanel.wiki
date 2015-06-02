@@ -52,7 +52,7 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 
 #### Name your Server
 
-![](https://lh3.googleusercontent.com/WowhVTkuiP98rULt32eAjteJOJIr8GziaxkW8xsB7g=w359-h60-no)
+![](https://lh3.googleusercontent.com/fVtVXzQ9JPyGpjGImRLsWZaPRM1h61qrlnO0yVU1mQ=w359-h60-no)
 ![](https://lh3.googleusercontent.com/woz-c6RUWX0odGNoe5tvrGNrdYFF9csSidFEdTRLxA=w361-h53-no)
 
 #### Game Mode
