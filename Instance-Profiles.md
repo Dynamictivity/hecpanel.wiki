@@ -10,6 +10,14 @@
 - [[Online Mode|]]
 - [[Max Floating Objects|]]
 - [[Environment Hostility|]]
+- [[Auto Healing|]]
+- [[Enable Copy Paste|]]
+- [[Auto Save|]]
+- [[Weapons Enabled|]]
+- [[Show Player Names on Hud|]]
+- [[Thruster Damage|]]
+- [[Cargo Ships Enabled|]]
+- [[Enable Spectator|]]
 
 ---
 #### Preparing to Edit
