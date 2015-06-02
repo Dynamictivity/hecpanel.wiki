@@ -3,7 +3,13 @@
 ### Contents: 
 - [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]
 - [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
-
+- [[Game Mode|]]
+- [[Inventory Size Multiplier|]]
+- [[Assembler Speed/Efficiency Multiplier|]]
+- [[Refinery Speed Multiplier|]]
+- [[Online Mode|]]
+- [[Max Floating Objects|]]
+- [[Environment Hostility|]]
 ---
 #### Preparing to Edit
 
