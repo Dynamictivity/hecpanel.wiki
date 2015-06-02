@@ -1,7 +1,7 @@
 # Configure your Instance Profile
 
 Contents:
-- [[Preparing to Edit|Preparing to Edit]]
+- [[Preparing to Edit|### Preparing to Edit]]
 
 ### Preparing to Edit
 
