@@ -7,7 +7,7 @@
 - [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
 - [[Game Mode|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#game-mode]]
 - [[Inventory Size Multiplier|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#inventory-size-multiplier]]
-- [[Assembler Speed/Efficiency Multiplier|]]
+- [[Assembler Speed/Efficiency Multiplier|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#assembler-speedefficiency-multiplier]]
 - [[Refinery Speed Multiplier|]]
 - [[Online Mode|]]
 - [[Max Floating Objects|]]
@@ -91,4 +91,3 @@ Your <b>volume</b> indicates your Inventory Size.
 ![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no)
 
 ####Assembler Speed/Efficiency Multiplier
-
