@@ -1,4 +1,6 @@
-## How to Configure your Instance Profile
+# How to Configure your Instance Profile
+
+### Preparing to Edit
 
 Login into the [Control Panel](http://panel.hostedspaceengineers.com/) with your Hosted Engineers credentials. Click Instance Profiles.
 
