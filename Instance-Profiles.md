@@ -285,7 +285,7 @@ Enable/Disable the use of scripts to be used in the programmable block.
 
 Enable/Disable the use of oxygen in your server. For a more realistic setting it is recommended you turn oxygen on. 
 
-With Oxygen Enabled ------------ With Oxygen Disabled
+With Oxygen Enabled -------- With Oxygen Disabled
 
 ![](https://lh3.googleusercontent.com/ust2pi7Un2eqqhDNsxw-6UW7mL7EAgZsO9j7YrgvJuw=w205-h327-no)  ![](https://lh3.googleusercontent.com/QAdV6KaOxaA19J67G5KK9UzdZeSXe9Jdi4VDr0jC17o=w204-h304-no)
 
