@@ -92,6 +92,28 @@ Your <b>volume</b> indicates your Inventory Size.
 
 ####Assembler Speed/Efficiency Multiplier
 
+****__Assembler Speed:__****
+
+Increasing this number above 1 will multiply the default speed of all Assemblers by your chosen number.
+
+****i.e****
+
+x2 = Double the speed
+
+x3 = Triple the speed
+
+Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size.
+
+Assembler Efficiency:
+
+Increasing this number above 1 will multiply the default efficiency of all Assemblers by your chosen number.
+
+****i.e****
+
+x2 = Double the efficiency
+
+x3 = Triple the efficiency
+
 ####Refinery Speed Multiplier
 
 Increasing this number above 1 will multiply the default speed of all refineries by your chosen number.
@@ -118,9 +140,14 @@ For large servers with significant traffic, it is recommended you configure this
 
 ####Environment Hostility
 
+There are 4 levels of Environment Hostility. Each level represents the frequency of meteor showers. Safe does not result in any meteor shower events. CATACLYSM_UNREAL results in constant meteor showers. 
+
+- SAFE
+- NORMAL
+- CATACLYSM 
+- CATACLYSM_UNREAL
 
 
 ####Auto Healing
 
 Auto-healing heals players during periods where they are not receiving injuries. For more realistic game play, it is recommended you turn this off. 
-
