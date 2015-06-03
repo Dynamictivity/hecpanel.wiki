@@ -140,7 +140,7 @@ For large servers with significant traffic, it is recommended you configure this
 
 ####Environment Hostility
 
-There are 4 levels of Environment Hostility. Each level represents the frequency of meteor showers. Safe does not result in any meteor shower events. CATACLYSM_UNREAL results in constant meteor showers. 
+There are 4 levels of Environment Hostility. Each level represents the frequency of meteor showers. SAFE does not result in any meteor shower events. CATACLYSM_UNREAL results in constant meteor showers. 
 
 - SAFE
 - NORMAL
