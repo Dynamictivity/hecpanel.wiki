@@ -99,6 +99,7 @@ Increasing this number above 1 will multiply the default speed of all refineries
 ****i.e****
 
 x2 = Double the speed
+
 x3 = Triple the speed
 
 Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size.
