@@ -96,17 +96,9 @@ Your <b>volume</b> indicates your Inventory Size.
 
 Increasing this number above 1 will multiply the default speed of all Assemblers by your chosen number.
 
-****i.e****
-
-x2 = Double the speed
-
-x3 = Triple the speed
-
-Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size.
-
 ***__Assembler Efficiency:__***
 
-Increasing this number above 1 will multiply the default efficiency of all Assemblers by your chosen number. Efficiency is defined by the number of ingots used o
+Increasing this number above 1 will multiply the default efficiency of all Assemblers by your chosen number. Efficiency is defined by the number of ingots used by the assembler. 
 
 ****i.e****
 
@@ -115,7 +107,7 @@ x2 = Double the efficiency
 x3 = Triple the efficiency
 
 
-Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size.
+Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size. (Applies to both Speed and Efficiency)
 
 __Note:__
 
@@ -210,3 +202,55 @@ Players can currently keep their Respawn Ships by merging them with a station be
 ####Reset Ownership
 
 Reset owners of all blocks to nobody.
+
+####Welder/Grinder Speed Multipliers
+
+***__Welder Multiplier__***
+Increasing this number above 1 will multiply the default speed of all welding by your chosen number.
+
+***__Grinding Multiplier__***
+Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
+
+****i.e****
+
+x2 = Double the speed
+
+x3 = Triple the speed
+
+####Realistic Sound
+
+This toggles the in-game sound noises. You can hear thrusters roar, refineries and assemblers at work, grinders hacking away, welders, and even alert noises produces by the sound block.
+
+####Client Can Save
+
+If set to "True," Players will have to ability to save (save, save as)the current server map to their machine. 
+
+***i.e***
+
+Clients can save
+
+![](https://lh3.googleusercontent.com/Qgj_EzMGzhQcX6snl0WK_4qN3Dw1I3rEZTXFkZwrDSc=w280-h348-no
+
+####Hack Speed Multiplier
+
+Hack Speed has to do with the speed it takes to grind down __any__ enemy object. Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
+
+****i.e****
+
+x2 = Double the speed
+
+x3 = Triple the speed
+
+####Permanent Death
+
+If set to "True," the player looses everything if he/she dies and has no available medical room for respawning. 
+
+####Spawn Ship Time Multiplier
+
+Spawn Ship Time is the enforced delay between spawning another respawnship. Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
+
+****i.e****
+
+x2 = Double the speed
+
+x3 = Triple the speed
