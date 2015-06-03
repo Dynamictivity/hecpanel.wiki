@@ -225,7 +225,7 @@ This toggles the in-game sound noises. This enables you to hear thrusters roar, 
 
 ####Client Can Save
 
-If set to "True," Players will have to ability to save (save, save as) the current server map to their machine. 
+If set to "True," players will have to ability to save (save, save as) the current server map to their machine. 
 
 ***i.e***
 
