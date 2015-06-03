@@ -4,7 +4,7 @@
 
 ### Contents: 
 - [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]                                      
-- [[Name your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#name-your-server]]
+- [[Naming your Server|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#naming-your-server]]
 - [[Game Mode|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#game-mode]]
 - [[Inventory Size Multiplier|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#inventory-size-multiplier]]
 - [[Assembler Speed/Efficiency Multiplier|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#assembler-speedefficiency-multiplier]]
@@ -52,7 +52,7 @@ Or to configure a pre-existing Instance Profile, click the gear symbol under the
 
 ![](https://lh3.googleusercontent.com/K1cdPkQKCP2in6S6oTNk2YvWXH5uFriYgl34rTeMHg=w87-h68-no)
 
-#### Name your Server
+#### Naming your Server
 
 It is recommended that you give your Instance Profile a unique name to indicate its purpose. This is so it can be <i>easily</i> used as a reference. 
 
