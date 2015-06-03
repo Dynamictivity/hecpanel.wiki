@@ -293,5 +293,50 @@ With Oxygen Enabled -------- With Oxygen Disabled
 
 Larger view distances can cause performance issues on how many objects are in the world. Large view distances are not recommended on worlds with high asteroid densities. If you want to create an exploration setting, it is recommended that you use 7000km as it is also performance friendly for your players. 
 
+####Scenario Subtype
 
+There are 7 types of Scenarios. Each Scenario provides a different story setup that players can start at. 
 
+***__Easy Start 1__***
+
+Start on an asteroid platform with one large ship and two small ships.
+
+![](https://lh3.googleusercontent.com/K-JnGgCTd6cNWobSEd4uba_RrT2rJodeRiP4dJOEbSk=w201-h113-no)
+
+***__Easy Start 2__***
+
+Start in a green asteroid station with several large ships and small ships (This is a large scene!)
+
+![](https://lh3.googleusercontent.com/o6F3ojL3o1f1UDNjjNPcsbQW8GTAUjIL-XTgjZ6sSM4=w201-h113-no)
+
+***__Lone Survivor__***
+
+Start on an abandoned asteroid platform with no ships, you have to start from scratch.
+
+![](https://lh3.googleusercontent.com/AcYCF0YF-AdFgJEYX-0y56ZBPikdpiAZAqvkeOeI7kI=w201-h113-no)
+
+***__Crashed Red Ship__***
+
+You crashed, and now you must survive!
+
+![](https://lh3.googleusercontent.com/Bg-1sOEjC5-DMAoJlBI_o0rrAnWiUjAE-D7JQdB4-fU=w201-h113-no)
+
+***__Two Platforms__***
+
+Competitive two-team multiplayer world.
+
+![](https://lh3.googleusercontent.com/ShBMCo_TGXG-t-hI8KlKB8T1XAE3CtgQlAvSvIDaAOY=w201-h113-no)
+
+***__Asteroids__***
+
+Start in a rescue ship with very limited resources near a small asteroid field.
+
+![](https://lh3.googleusercontent.com/MwTHgssHXqOyUfieQTu6FfvyI_YF6WAqvrSRqyDBA94=w201-h113-no)
+
+***__Empty World__***
+
+Empty world with no asteroids or ships. This map is suitable for creative mode.
+
+![](https://lh3.googleusercontent.com/Mgcolqv-PfmFiPRmV9dylFn8KN1byiFV1PWyJjRTmG8=w201-h113-no)
+
+####Asteroid Amount
