@@ -179,4 +179,4 @@ When set to "True," each player can see names of other players above their chara
 
 Thruster flame deals damage to blocks, players and small objects.
 
-![](https://lh3.googleusercontent.com/wn0koNrT0yy0Q6QnbUUDP2gO6uCzDcOrMxjhKQhiag=w500-h281-no)![](https://lh3.googleusercontent.com/CEXEfhJgcV1703ru26nNYmXteb9-G7RRk64btaV9Ww=w500-h281-no)
+![](https://lh3.googleusercontent.com/QhItOQgsSPDeB1tmAwXePCHqc_k02c1bwUm5SaiOhgE=w300-h168-no)![](https://lh3.googleusercontent.com/l2FDQDepiiZ_GiDvlfqrl4Zu4zJhPwJ6lt6ktorZaeI=w300-h168-no)
