@@ -104,7 +104,7 @@ x3 = Triple the speed
 
 Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size.
 
-Assembler Efficiency:
+***__Assembler Efficiency:__***
 
 Increasing this number above 1 will multiply the default efficiency of all Assemblers by your chosen number.
 
