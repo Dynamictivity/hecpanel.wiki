@@ -206,10 +206,12 @@ Reset owners of all blocks to nobody.
 ####Welder/Grinder Speed Multipliers
 
 ***__Welder Multiplier__***
-Increasing this number above 1 will multiply the default speed of all welding by your chosen number.
+
+This setting increases the time it takes to Weld. Increasing this number above 1 will multiply the default speed of all welding by your chosen number.
 
 ***__Grinding Multiplier__***
-Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
+
+This setting increases the time it takes to Grind. Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
 
 ****i.e****
 
@@ -219,11 +221,11 @@ x3 = Triple the speed
 
 ####Realistic Sound
 
-This toggles the in-game sound noises. You can hear thrusters roar, refineries and assemblers at work, grinders hacking away, welders, and even alert noises produces by the sound block.
+This toggles the in-game sound noises. This enables you to hear thrusters roar, refineries and assemblers at work, grinders hacking away, welders, and even alert noises produced by the sound block.
 
 ####Client Can Save
 
-If set to "True," Players will have to ability to save (save, save as)the current server map to their machine. 
+If set to "True," Players will have to ability to save (save, save as) the current server map to their machine. 
 
 ***i.e***
 
@@ -247,7 +249,7 @@ If set to "True," the player looses everything if he/she dies and has no availab
 
 ####Spawn Ship Time Multiplier
 
-Spawn Ship Time is the enforced delay between spawning another respawnship. Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
+Spawn Ship Time is the enforced delay between spawning another respawnship. Increasing this number above 1 will multiply the default respawnship time by your chosen number.
 
 ****i.e****
 
