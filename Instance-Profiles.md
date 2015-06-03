@@ -229,11 +229,11 @@ If set to "True," Players will have to ability to save (save, save as)the curren
 
 Clients can save
 
-![](https://lh3.googleusercontent.com/Qgj_EzMGzhQcX6snl0WK_4qN3Dw1I3rEZTXFkZwrDSc=w280-h348-no
+![](https://lh3.googleusercontent.com/Qgj_EzMGzhQcX6snl0WK_4qN3Dw1I3rEZTXFkZwrDSc=w280-h348-no)
 
 ####Hack Speed Multiplier
 
-Hack Speed has to do with the speed it takes to grind down __any__ enemy object. Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
+Hack Speed is the speed it takes to grind down __any__ enemy object. Increasing this number above 1 will multiply the default speed of all grinding by your chosen number.
 
 ****i.e****
 
