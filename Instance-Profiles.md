@@ -182,3 +182,31 @@ Thruster flame deals damage to blocks, players and small objects.
 Thruster Damage On --------------------------- Thruster Damage off
 
 ![](https://lh3.googleusercontent.com/QhItOQgsSPDeB1tmAwXePCHqc_k02c1bwUm5SaiOhgE=w300-h168-no)   ![](https://lh3.googleusercontent.com/l2FDQDepiiZ_GiDvlfqrl4Zu4zJhPwJ6lt6ktorZaeI=w300-h168-no)
+
+####Cargo Ships Enabled
+
+Toggle whether random Cargo Ships will be enabled.
+
+![](https://lh3.googleusercontent.com/aJkBHV0Z5yBHmXp8D8T9B4iSi1wyWs_xzMjdP1QtBqo=w400-h300-no)
+
+####Enable Spectator
+
+All all players to go into Spectator mode. 
+
+####Remove Trash
+
+If set to "True," ships that are considered to be trash will be removed to make the game run more smoothly. To be considered trash, the grid has to contain just a few blocks, be in uniform linear motion, be powered down, uncontrolled, without a medbay and far enough from all players so that they can barely see it. 
+
+####World Size Km
+
+When set, the game area is limited to a cube with a side length set to your chosen size. All objects that leave the game area will be removed from the game. Characters leaving the game area will be killed. Coordinates (0,0,0) represent the center of the cube.
+
+####Respawn Ship Delete
+
+When set to "True," this setting will delete the Respawn Ship when the player leaves the server/spawns in a new ship. 
+
+Players can currently keep their Respawn Ships by merging them with a station before disconnecting. 
+
+####Reset Ownership
+
+Reset owners of all blocks to nobody.
