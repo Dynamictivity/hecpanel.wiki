@@ -275,12 +275,21 @@ Procedural Seed = 1763206327
 
 ####Destructible Blocks
 
+Enable/Disable blocks to be destroyed.
+
 ####Enable Ingame Scripts
+
+Enable/Disable the use of scripts to be used in the programmable block. 
 
 ####Enable Oxygen
 
-####View Distance
+Enable/Disable the use of oxygen in your server. For a more realistic setting it is recommended you turn oxygen on. 
 
+With Oxygen Disabled ------------------ With Oxygen Enabled
+
+![](https://lh3.googleusercontent.com/QAdV6KaOxaA19J67G5KK9UzdZeSXe9Jdi4VDr0jC17o=w204-h304-no)![](https://lh3.googleusercontent.com/ust2pi7Un2eqqhDNsxw-6UW7mL7EAgZsO9j7YrgvJuw=w205-h327-no)
+
+####View Distance
 
 
 
