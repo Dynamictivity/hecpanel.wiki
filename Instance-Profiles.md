@@ -91,3 +91,35 @@ Your <b>volume</b> indicates your Inventory Size.
 ![](https://lh3.googleusercontent.com/h7Zhq5ajfa8lQkOaICe5bsbh69B4HNfZkxW6PGz8Hw=w204-h300-no)
 
 ####Assembler Speed/Efficiency Multiplier
+
+####Refinery Speed Multiplier
+
+Increasing this number above 1 will multiply the default speed of all refineries by your chosen number.
+
+****i.e****
+
+x2 = Double the speed
+x3 = Triple the speed
+
+Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size.
+
+####Online Mode
+
+There are two types of Online modes that you can choose from. The first option is PUBLIC and everyone has the ability to join your server. The second option is PRIVATE and only members in your steam group can join if they have the IP address. 
+
+For a Tutorial on how restrict your server to your steam group, click here. (Not currently available)
+
+####Max Floating Objects
+
+Maximum number of small objects floating in space. [ore, ingots, and components]
+WARNING - Values higher than 64 can significantly affect performance!
+For large servers with significant traffic, it is recommended you configure this setting below 20 or set to 0. Configuring this to 0 will force all mining to solely be done with a drill ship. 
+
+####Environment Hostility
+
+
+
+####Auto Healing
+
+Auto-healing heals players during periods where they are not receiving injuries. For more realistic game play, it is recommended you turn this off. 
+
