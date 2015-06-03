@@ -256,3 +256,34 @@ Spawn Ship Time is the enforced delay between spawning another respawnship. Incr
 x2 = Double the speed
 
 x3 = Triple the speed
+
+####Procedural Density/Seed
+
+***__Density__***
+The Procedural Density represents the density of the asteroids in your world or how close they are to each other.
+
+****i.e***
+
+.5 Density will equate to approximately 5-8km between each asteroid.
+
+***__Seed__***
+
+The Procedural Seed is used to generate random worlds. To create an infinite world set your world size to 0km, and enter in 10 random digits.
+
+***i.e***
+Procedural Seed = 1763206327 
+
+####Destructible Blocks
+
+####Enable Ingame Scripts
+
+####Enable Oxygen
+
+####View Distance
+
+
+
+
+
+
+
