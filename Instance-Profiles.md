@@ -30,11 +30,11 @@
 - [[Hack Speed Multiplier|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#hack-speed-multiplier]]
 - [[Permanent Death|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#permanent-death]]
 - [[Spawn Ship Time Multiplier|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#spawn-ship-time-multiplier]]
-- [[Procedural Density/Seed|]]
-- [[Destructible Blocks|]]
-- [[Enable Ingame Scripts|]]
-- [[Enable Oxygen|]]
-- [[View Distance|]]
+- [[Procedural Density/Seed|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#procedural-densityseed]]
+- [[Destructible Blocks|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#destructible-blocks]]
+- [[Enable Ingame Scripts|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#enable-ingame-scripts]]
+- [[Enable Oxygen|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#enable-oxygen]]
+- [[View Distance|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#view-distance]]
 - [[Scenario Subtype|]]
 - [[Asteroid Amount|]]
 
@@ -292,7 +292,6 @@ With Oxygen Enabled -------- With Oxygen Disabled
 ####View Distance
 
 Larger view distances can cause performance issues on how many objects are in the world. Large view distances are not recommended on worlds with high asteroid densities. If you want to create an exploration setting, it is recommended that you use 7000km as it is also performance friendly for your players. 
-
 
 
 
