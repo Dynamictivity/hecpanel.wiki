@@ -106,13 +106,20 @@ Beware: The higher you increase this number, the higher productivity that will o
 
 ***__Assembler Efficiency:__***
 
-Increasing this number above 1 will multiply the default efficiency of all Assemblers by your chosen number.
+Increasing this number above 1 will multiply the default efficiency of all Assemblers by your chosen number. Efficiency is defined by the number of ingots used o
 
 ****i.e****
 
 x2 = Double the efficiency
 
 x3 = Triple the efficiency
+
+
+Beware: The higher you increase this number, the higher productivity that will occur on your server over a given time. This will result in a faster increase of your world map size.
+
+__Note:__
+
+It is recommended that you set both the speed and efficiency to the same value. 
 
 ####Refinery Speed Multiplier
 
@@ -151,3 +158,26 @@ There are 4 levels of Environment Hostility. Each level represents the frequency
 ####Auto Healing
 
 Auto-healing heals players during periods where they are not receiving injuries. For more realistic game play, it is recommended you turn this off. 
+
+####Enable Copy Paste
+
+Copy/Paste allows you to create a new ship or station directly from your clipboard. This option will only work in Creative Mode.
+
+####Auto Save
+
+Toggle on/off the option for your server to automatically save. 
+
+####Weapons Enabled
+
+Enable/Disable all weapons and explosives. 
+
+####Show Player Names on Hud
+
+When set to "True," each player can see names of other players above their characters. You can toggle your personal broadcasting off/on by pressing the letter, "o" on your keyboard.
+
+####Thruster Damage
+
+Thruster flame deals damage to blocks, players and small objects.
+
+![](https://lh3.googleusercontent.com/wn0koNrT0yy0Q6QnbUUDP2gO6uCzDcOrMxjhKQhiag=w500-h281-no)
+![](https://lh3.googleusercontent.com/CEXEfhJgcV1703ru26nNYmXteb9-G7RRk64btaV9Ww=w500-h281-no)
