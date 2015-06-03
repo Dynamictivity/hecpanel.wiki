@@ -92,7 +92,7 @@ Your <b>volume</b> indicates your Inventory Size.
 
 ####Assembler Speed/Efficiency Multiplier
 
-****__Assembler Speed:__****
+***__Assembler Speed:__***
 
 Increasing this number above 1 will multiply the default speed of all Assemblers by your chosen number.
 
