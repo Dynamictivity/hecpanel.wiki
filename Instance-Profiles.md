@@ -183,7 +183,7 @@ Toggle whether random Cargo Ships will be enabled.
 
 ####Enable Spectator
 
-All all players to go into Spectator mode. 
+All players to go into Spectator mode. 
 
 ####Remove Trash
 
