@@ -35,8 +35,8 @@
 - [[Enable Ingame Scripts|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#enable-ingame-scripts]]
 - [[Enable Oxygen|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#enable-oxygen]]
 - [[View Distance|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#view-distance]]
-- [[Scenario Subtype|]]
-- [[Asteroid Amount|]]
+- [[Scenario Subtype|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#scenario-subtype]]
+- [[Asteroid Amount|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#asteroid-amount]]
 
 ---
 #### Preparing to Edit
