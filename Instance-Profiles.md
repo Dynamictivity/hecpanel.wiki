@@ -291,6 +291,7 @@ With Oxygen Enabled -------- With Oxygen Disabled
 
 ####View Distance
 
+Larger view distances can cause performance issues on how many objects are in the world. Large view distances are not recommended on worlds with high asteroid densities. If you want to create an exploration setting, it is recommended that you use 7000km as it is also performance friendly for your players. 
 
 
 
