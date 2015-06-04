@@ -1,7 +1,5 @@
 # Configure your Instance Profile
 
-***
-
 ### Contents: 
 - [[Preparing to Edit|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#preparing-to-edit]]                                      
 - [[Naming your Instance Profile|https://github.com/Dynamictivity/hecpanel/wiki/Instance-Profiles#naming-your-instance-profile]]
