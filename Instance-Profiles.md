@@ -340,3 +340,5 @@ Empty world with no asteroids or ships. This map is suitable for creative mode.
 ####Asteroid Amount
 
 Asteroid amount has a limit of 10. These are massive asteroids that you can add to your server. 
+
+![](https://lh3.googleusercontent.com/-Lw6Xr4K5X2QKbd6dI34_9osJa-PVh9B1n9kQ-KDKkU=w184-h181-no)
