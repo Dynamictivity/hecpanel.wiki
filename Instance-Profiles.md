@@ -336,7 +336,7 @@ Start in a rescue ship with very limited resources near a small asteroid field.
 
 Empty world with no asteroids or ships. This map is suitable for creative mode.
 
-![](https://lh3.googleusercontent.com/Mgcolqv-PfmFiPRmV9dylFn8KN1byiFV1PWyJjRTmG8=w201-h113-no)
+![]()
 
 ####Asteroid Amount
 
