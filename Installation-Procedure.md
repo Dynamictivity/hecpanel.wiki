@@ -27,12 +27,14 @@ The following installation instructions are not production-ready, please ensure 
      - Adjust the values in hecpanelconfig.php to your liking.
 
 ## Setup Application Skeleton and Folders
-1. Create a new folder `C:\INSTANCES`
-2. Create a new folder `C:\INSTANCES\DEV_INSTANCES`
-3. Create a new folder `C:\INSTANCES\DEV_INSTANCES_BACKUP`
-4. Create a new folder `C:\INSTANCES\LIBS`
-5. Create a new folder `C:\INSTANCES\LIBS\DEV`
-6. Copy the contents of `C:\xampp\htdocs\hecpanel\app\Config\SKEL` to `C:\INSTANCES\LIBS\DEV`
+1. Create a new folder `C:\SERVER`
+2. Create a new folder `C:\SERVER\BACKUPS`
+3. Create a new folder `C:\SERVER\BACKUPS\DEV`
+4. Create a new folder `C:\SERVER\INSTANCES`
+5. Create a new folder `C:\SERVER\INSTANCES\DEV`
+6. Create a new folder `C:\SERVER\LIBS`
+7. Create a new folder `C:\SERVER\LIBS\DEV`
+8. Copy the contents of `C:\xampp\htdocs\hecpanel\app\Config\SKEL` to `C:\SERVER\LIBS\DEV`
 
 ## Configure Host Server
 1. Log-in to `http://localhost/hecpanel/admin/instances/host_servers` using the following username/password: `hecadmin/hecadmin`
@@ -40,21 +42,19 @@ The following installation instructions are not production-ready, please ensure 
 3. From a command prompt on the host system, type the following to retrieve your "Servername": `hostname`
 4. Input that hostname into the "Servername" field in the form.
 5. Input `localhost` into the form for "Hostname".
-6. From a command prompt on the host system, type the following to retrieve your "IP Address": `ipconfig`
-7. Input the "IPv4 Address" address in to the "IP Address" field of the form.
-8. Input `0` into the form field for "Instance Limit Override".
-9. Click on "Submit"
-10. Open up `C:\xampp\htdocs\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'xampp' . DS . 'htdocs' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
-11. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix B**
-12. Proceed to "Instances -> Command Queue" and click on "Add New".
-13. Select the "Command": `[checkForUpdates] Check for Space Engineers updates`
-14. Select the "Host Server": `localhost`
-15. Ensure that "Enabled" is `checked`.
-16. Click on "Submit".
-17. Proceed to `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` You should see a bunch of files being copied, if not, please double-check all paths, folder creations and Steam/Space Engineers installation.
+6. Input `127.0.0.1` address in to the "IP Address" field of the form.
+7. Click on "Submit"
+8. Open up `C:\xampp\htdocs\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'xampp' . DS . 'htdocs' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
+9. Proceed to `C:\SERVER\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix B**
+10. Proceed to "Instances -> Command Queue" and click on "Add New".
+11. Select the "Command": `[checkForUpdates] Check for Space Engineers updates`
+12. Select the "Host Server": `localhost`
+13. Ensure that "Enabled" is `checked`.
+14. Click on "Submit".
+15. Proceed to `C:\SERVER\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` You should see a bunch of files being copied, if not, please double-check all paths, folder creations and Steam/Space Engineers installation.
 
 ## Setup Cron-Job
-1. Use "Windows Task Scheduler" or another cron-tool of your choice to automatically call `C:\INSTANCES\LIBS\DEV\SERVER_SCRIPTS\cron.bat` every minute.
+1. Use "Windows Task Scheduler" or another cron-tool of your choice to automatically call `C:\SERVER\LIBS\DEV\SERVER_SCRIPTS\cron.bat` every minute.
 
 ## Test Installation
 1. Proceed to "Instances -> List Instances" and click on "Add New".
