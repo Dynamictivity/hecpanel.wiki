@@ -42,7 +42,7 @@ The following installation instructions are not production-ready, please ensure 
 3. From a command prompt on the host system, type the following to retrieve your "Servername": `hostname`
 4. Input that hostname into the "Servername" field in the form.
 5. Input `localhost` into the form for "Hostname".
-6. Input `127.0.0.1` address in to the "IP Address" field of the form.
+6. Input the address `127.0.0.1` in to the "IP Address" field of the form.
 7. Click on "Submit"
 8. Open up `C:\xampp\htdocs\hecpanel\app\Console\cake.php` and uncomment this line: `//ini_set('include_path', $root . PATH_SEPARATOR . 'C:' . DS . 'xampp' . DS . 'htdocs' . DS . 'hecpanel' . DS . 'lib' . PATH_SEPARATOR . ini_get('include_path'));`
 9. Proceed to `C:\SERVER\LIBS\DEV\SERVER_SCRIPTS` on the command-line and execute `cron.bat` Compare your results with **Appendix B**
