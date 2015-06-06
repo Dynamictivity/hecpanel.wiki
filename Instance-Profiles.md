@@ -41,7 +41,8 @@
 
 Login into the [Control Panel](http://panel.hostedspaceengineers.com/) with your Hosted Engineers credentials. Click Instance Profiles.
 
-![]()
+![](https://lh3.googleusercontent.com/lHKWCom3iN9CnyMSIFXRXjsn6qMprO9n5JqGonRLAA=w172-h38-no)
+
 To create a new Instance Profile, click Add New. 
 
 ![](https://lh3.googleusercontent.com/aos-nejv5xPHoxafrQTQDBP4MrUvXAc6HSJizkL7Qg=w87-h37-no)
