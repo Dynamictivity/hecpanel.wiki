@@ -45,7 +45,7 @@ Login into the [Control Panel](http://panel.hostedspaceengineers.com/) with your
 
 To create a new Instance Profile, click Add New. 
 
-![](https://lh3.googleusercontent.com/aos-nejv5xPHoxafrQTQDBP4MrUvXAc6HSJizkL7Qg=w87-h37-no)
+![](http://i1341.photobucket.com/albums/o750/brandonbattelle/Cofigure%20your%20instance%20profile/Click%20Add%20New_zpssrz9nyvs.png)
 
 Or to configure a pre-existing Instance Profile, click the gear symbol under the Actions heading of your desired profile.
 
