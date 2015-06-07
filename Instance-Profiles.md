@@ -49,7 +49,7 @@ To create a new Instance Profile, click Add New.
 
 Or to configure a pre-existing Instance Profile, click the gear symbol under the Actions heading of your desired profile.
 
-![](https://lh3.googleusercontent.com/K1cdPkQKCP2in6S6oTNk2YvWXH5uFriYgl34rTeMHg=w87-h68-no)
+![](http://i1341.photobucket.com/albums/o750/brandonbattelle/Cofigure%20your%20instance%20profile/Edit%20Instance%20Profile_zpslfo0b3bw.png)
 
 #### Naming your Instance Profile
 
