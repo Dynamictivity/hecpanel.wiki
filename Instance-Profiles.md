@@ -57,7 +57,7 @@ It is recommended that you give your Instance Profile a unique name to indicate 
 
 ****i.e****
 
-![](https://lh3.googleusercontent.com/WLfFvMLlzR98v41jiAR-hYWUsJqp9wTB1Wztf8IVVA=w359-h60-no)
+![](http://i1341.photobucket.com/albums/o750/brandonbattelle/Cofigure%20your%20instance%20profile/Instance%20Profile%20naming%20Creative_zpswrw2sima.png)
 
 The image above can be used for your Creative profile configuration, while the image below can be used for your Survival profile configuration.
 
